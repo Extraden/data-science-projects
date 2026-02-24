@@ -1,0 +1,35 @@
+# Customer Churn Prediction
+
+Classification project to predict customer churn and identify key drivers.
+
+- **Type:** Classification
+- **Main metric / outcome:** ROC-AUC / F1 (see notebook)
+
+## Contents
+- `notebook.ipynb` — the full analysis / modeling notebook
+- `data/` — place datasets here (not included in the repository)
+
+## Data
+The original datasets from the course are **not included** in this repo (license/size).  
+To run the notebook locally, put the required files into:
+
+```
+projects/customer_churn/data/
+```
+
+## How to run
+From the repository root:
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+jupyter lab
+```
+
+## Notes (portfolio version)
+- Review / grading comments were removed.
+- Dataset paths were normalized to `data/`.
+- A reproducibility seed (`SEED = 42`) was added.
+
+## Original course title (transliterated)
+Ottok klientov

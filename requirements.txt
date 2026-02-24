@@ -1,0 +1,15 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+statsmodels
+nltk
+tqdm
+lightgbm
+catboost
+xgboost
+opencv-python
+tensorflow
+torch
+torchvision
